@@ -1,0 +1,43 @@
+#include<stdio.h>
+#include<conio.>
+void main() {
+   
+    int a[3][3][3],b[3][3][3],c[3][3][3],i,j,k;
+    printf("enter 27 element for first matrix:");
+    for(i=0;i<3;i++)
+    {for(j=0;j<3;j++)
+    {for(k=0;k<3;k++)
+    {scanf("%d",&a[i][j][k]);}}}
+    printf("enter 27 element for second matrix:");
+    for(i=0;i<3;i++)
+    {for(j=0;j<3;j++)
+    {for(k=0;k<3;k++)
+    {scanf("%d",&b[i][j][k]);}}}
+    printf("here first 3d array\n");
+    for(i=0;i<3;i++)
+    {for(j=0;j<3;j++)
+    {for(k=0;k<3;k++)
+    {printf("%5d",a[i][j][k]);}
+    printf("\n");}}
+    printf("here is your second 3d array\n");
+    for(i=0;i<3;i++)
+    {for(j=0;j<3;j++)
+    {for(k=0;k<3;k++)
+    {printf("%5d",b[i][j][k]);}
+    printf("\n");}}
+    // adding two array
+
+for(i=0;i<3;i++)
+{for(j=0;j<3;j++)
+{for(k=0;k<3;k++)
+{c[i][j][k]=a[i][j][k]+b[i][j][k];}}}
+printf("\n here sum of both 3d array\n");
+for(i=0;i<3;i++)
+{for(j=0;j<3;j++)
+{for(k=0;k<3;k++)
+{printf("%5d",c[i][j][k]);}
+printf("\n");}}
+
+
+    getch();
+}
